@@ -1,6 +1,4 @@
-//INTRODUCTION
 
-// Time-based greeting
 function setGreeting() {
   const hour = new Date().getHours();
   let greeting;
@@ -26,7 +24,6 @@ You don't have to do anything to deserve care. I just want you to know that you'
 
 I hope this brings a little smile to your day and something you can look back on when you feel lonely or distant from your babycakes. ♡`;
 
-// 2) Interactive envelope: open it and jump to the letter.
 const envelopeButton = document.querySelector("#envelope-button");
 const envelopeHint = document.querySelector("#envelope-hint");
 
@@ -49,7 +46,7 @@ envelopeButton.addEventListener("click", () => {
   }
 });
 
-// 3) Typewriter letter effect.
+
 const typedLetter = document.querySelector("#typed-letter");
 const typingCursor = document.querySelector("#typing-cursor");
 const signature = document.querySelector("#signature");
@@ -72,12 +69,12 @@ function startTyping() {
       typingCursor.hidden = true;
       signature.hidden = false;
     }
-  }, 28); // Smaller number = faster typing.
+  }, 28); 
 }
 
 document.querySelector("#replay-letter").addEventListener("click", startTyping);
 
-// 4) Hidden messages: each card reveals its own message.
+
 const revealBox = document.querySelector("#message-reveal");
 const messageText = document.querySelector("#message-text");
 
@@ -93,7 +90,7 @@ document.querySelector("#close-reveal").addEventListener("click", () => {
   revealBox.classList.remove("visible");
 });
 
-// 5) Floating celadon hearts. A new one appears every few seconds.
+
 const heartContainer = document.querySelector("#floating-hearts");
 
 function createFloatingHeart() {
@@ -110,7 +107,7 @@ function createFloatingHeart() {
 
 setInterval(createFloatingHeart, 1500);
 
-// 5.1) FLOATING FUCKING FRENCH FRIES
+//  FLOATING FUCKING FRENCH FRIES
 function createFloatingImage() {
   const img = document.createElement("img");
   img.className = "floating-image";
